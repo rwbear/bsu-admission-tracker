@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T20:50:39.233Z",
+  "generatedAt": "2026-12-24T01:02:45.250Z",
   "origin": {
     "repo": "rwbear/bsu-admission-tracker",
     "branch": "cursor/admission-tracker-rebuild-be86"
@@ -7,10 +7,8 @@
   "universities": [
     {
       "id": "sb-bsu",
-      "updatedAt": "2026-12-23T20:50:39.233Z",
+      "updatedAt": "2026-12-24T01:02:45.251Z",
       "specialtyCount": 200
     }
-  ],
-  "commitSha": "b35eb77f48ef742d3a2ec600631ff0b54a433a33",
-  "publishedAt": "2026-12-23T21:07:59.969Z"
+  ]
 }
