@@ -3,7 +3,7 @@
   "name": "БГУ",
   "fullName": "Белорусский государственный университет",
   "hubUrl": "https://abiturient.bsu.by/priemnaia-kampaniia/monitoring-podachi-zaiavlenii",
-  "updatedAt": "2027-01-01T03:20:24.453Z",
+  "updatedAt": "2027-01-01T11:35:31.799Z",
   "specialtyCount": 200,
   "faculties": [
     {
@@ -416,7 +416,7 @@
       ],
       "estimatedPassing": 241,
       "sourceUrl": "https://abit.bsu.by/formk1?id=5",
-      "updatedAt": "2027-01-01T03:20:24.453Z",
+      "updatedAt": "2027-01-01T11:35:31.799Z",
       "sectionTitle": "Факультет социокультурных коммуникаций",
       "trackId": "nocert",
       "trackName": "Без сертификатов ЦТ или ЦЭ",
@@ -29920,15 +29920,15 @@
       "url": "https://abit.bsu.by/formk1?id=32",
       "status": 0,
       "message": "curl: (28) Connection timed out after 8002 milliseconds",
-      "via": "http://89.251.21.35:8080"
+      "via": "http://85.30.219.207:80"
     },
     {
       "facultyId": "29",
       "formId": "29",
       "url": "https://abit.bsu.by/formk1?id=29",
       "status": 0,
-      "message": "curl: (28) Connection timed out after 8002 milliseconds",
-      "via": "http://89.251.21.35:8080"
+      "message": "curl: (7) CONNECT tunnel failed, response 403",
+      "via": "http://85.30.219.207:80"
     },
     {
       "facultyId": "2",
@@ -29936,7 +29936,7 @@
       "url": "https://abit.bsu.by/formk1?id=2",
       "status": 0,
       "message": "curl: (28) Connection timed out after 8002 milliseconds",
-      "via": "http://89.251.21.35:8080"
+      "via": "http://85.30.219.207:80"
     },
     {
       "facultyId": "7",
@@ -29944,15 +29944,15 @@
       "url": "https://abit.bsu.by/formk1?id=7",
       "status": 0,
       "message": "curl: (28) Connection timed out after 8002 milliseconds",
-      "via": "http://89.251.21.35:8080"
+      "via": "http://85.30.219.207:80"
     },
     {
       "facultyId": "8",
       "formId": "8",
       "url": "https://abit.bsu.by/formk1?id=8",
       "status": 0,
-      "message": "curl: (28) Connection timed out after 8002 milliseconds",
-      "via": "http://89.251.21.35:8080"
+      "message": "curl: (28) Connection timed out after 8003 milliseconds",
+      "via": "http://85.30.219.207:80"
     },
     {
       "facultyId": "34",
@@ -29960,7 +29960,7 @@
       "url": "https://abit.bsu.by/formk1?id=34",
       "status": 0,
       "message": "curl: (28) Connection timed out after 8002 milliseconds",
-      "via": "http://89.251.21.35:8080"
+      "via": "http://85.30.219.207:80"
     },
     {
       "facultyId": "21",
@@ -29968,23 +29968,31 @@
       "url": "https://abit.bsu.by/formk1?id=21",
       "status": 0,
       "message": "curl: (28) Connection timed out after 8002 milliseconds",
-      "via": "http://89.251.21.35:8080"
+      "via": "http://85.30.219.207:80"
     },
     {
       "facultyId": "22",
       "formId": "22",
       "url": "https://abit.bsu.by/formk1?id=22",
       "status": 0,
-      "message": "curl: (28) Connection timed out after 8003 milliseconds",
-      "via": "http://89.251.21.35:8080"
+      "message": "curl: (28) Connection timed out after 8002 milliseconds",
+      "via": "http://85.30.219.207:80"
+    },
+    {
+      "facultyId": "6",
+      "formId": "6",
+      "url": "https://abit.bsu.by/formk1?id=6",
+      "status": 0,
+      "message": "curl: (28) Connection timed out after 8002 milliseconds",
+      "via": "http://85.30.219.207:80"
     },
     {
       "facultyId": "16",
       "formId": "16",
       "url": "https://abit.bsu.by/formk1?id=16",
       "status": 0,
-      "message": "curl: (28) Connection timed out after 8003 milliseconds",
-      "via": "http://89.251.21.35:8080"
+      "message": "curl: (7) CONNECT tunnel failed, response 403",
+      "via": "http://85.30.219.207:80"
     },
     {
       "facultyId": "17",
@@ -29992,7 +30000,15 @@
       "url": "https://abit.bsu.by/formk1?id=17",
       "status": 0,
       "message": "curl: (28) Connection timed out after 8002 milliseconds",
-      "via": "http://89.251.21.35:8080"
+      "via": "http://85.30.219.207:80"
+    },
+    {
+      "facultyId": "13",
+      "formId": "13",
+      "url": "https://abit.bsu.by/formk1?id=13",
+      "status": 0,
+      "message": "curl: (28) Connection timed out after 8002 milliseconds",
+      "via": "http://85.30.219.207:80"
     }
   ],
   "scrapeMeta": {
@@ -30001,61 +30017,59 @@
     "fetchVia": [
       {
         "facultyId": "32",
-        "via": "http://89.251.21.35:8080"
+        "via": "http://85.30.219.207:80"
       },
       {
         "facultyId": "29",
-        "via": "http://89.251.21.35:8080"
+        "via": "http://85.30.219.207:80"
       },
       {
         "facultyId": "2",
-        "via": "http://89.251.21.35:8080"
+        "via": "http://85.30.219.207:80"
       },
       {
         "facultyId": "7",
-        "via": "http://89.251.21.35:8080"
+        "via": "http://85.30.219.207:80"
       },
       {
         "facultyId": "8",
-        "via": "http://89.251.21.35:8080"
+        "via": "http://85.30.219.207:80"
       },
       {
         "facultyId": "34",
-        "via": "http://89.251.21.35:8080"
+        "via": "http://85.30.219.207:80"
       },
       {
         "facultyId": "21",
-        "via": "http://89.251.21.35:8080"
+        "via": "http://85.30.219.207:80"
       },
       {
         "facultyId": "22",
-        "via": "http://89.251.21.35:8080"
+        "via": "http://85.30.219.207:80"
       },
       {
         "facultyId": "5",
-        "via": "http://80.252.137.246:1194"
+        "via": "http://109.252.226.30:8080"
       },
       {
         "facultyId": "6",
-        "via": "http://80.252.137.246:1194"
+        "via": "http://85.30.219.207:80"
       },
       {
         "facultyId": "16",
-        "via": "http://89.251.21.35:8080"
+        "via": "http://85.30.219.207:80"
       },
       {
         "facultyId": "17",
-        "via": "http://89.251.21.35:8080"
+        "via": "http://85.30.219.207:80"
       },
       {
         "facultyId": "13",
-        "via": "http://80.252.137.246:1194"
+        "via": "http://85.30.219.207:80"
       }
     ],
     "okFormIds": [
-      "5",
-      "6",
-      "13"
+      "5"
     ],
     "failedFormIds": [
       "32",
@@ -30066,11 +30080,15 @@
       "34",
       "21",
       "22",
+      "6",
       "16",
-      "17"
+      "17",
+      "13"
     ],
     "hubUrl": "https://abiturient.bsu.by/priemnaia-kampaniia/monitoring-podachi-zaiavlenii",
     "retainedFormIds": [
+      "6",
+      "13",
       "32",
       "8",
       "34",
