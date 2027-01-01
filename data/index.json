@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T11:35:31.798Z",
+  "generatedAt": "2027-01-01T19:01:25.029Z",
   "origin": {
     "repo": "rwbear/bsu-admission-tracker",
     "branch": "cursor/admission-tracker-rebuild-be86"
@@ -10,7 +10,7 @@
       "name": "БГУ",
       "fullName": "Белорусский государственный университет",
       "specialtyCount": 200,
-      "updatedAt": "2027-01-01T11:35:31.799Z",
+      "updatedAt": "2027-01-01T19:01:25.030Z",
       "available": true,
       "faculties": [
         {
